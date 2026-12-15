@@ -1,4 +1,6 @@
-# HGreat's DataHarbor
+# HGreat's DataHarbor (Beta)
+
+> **Beta:** DataHarbor ist neu. Prüfe wichtige Ergebnisse bitte nach und melde Fehler gern über die Issues.
 
 **Excel-Dateien auswerten – Kennzahlen, Diagramme, Filter und Vergleiche.**
 Datei öffnen, und DataHarbor rechnet Summe, Durchschnitt, Median, Veränderung zur Vorperiode, Verlauf, Anteile je Kategorie und Verteilung aus. Mehrere Dateien werden zu Reitern, die du ausführlich miteinander vergleichst: Jahr gegen Jahr, Filiale gegen Filiale.
