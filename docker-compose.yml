@@ -1,0 +1,9 @@
+# HGreat's DataHarbor – Excel-Auswertung im Browser
+# Start: docker compose up -d   → http://<server>:8571
+services:
+  dataharbor:
+    image: ghcr.io/team-hgreat/dataharbor:latest
+    container_name: dataharbor
+    restart: unless-stopped
+    ports:
+      - "8571:8571"
