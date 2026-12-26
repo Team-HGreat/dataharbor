@@ -13,7 +13,11 @@ Deine Dateien verlassen dein Gerät nicht: Sie werden nur in der App bzw. im Bro
 - erkennt Kopfzeile, Zahlen im deutschen Format, Datumsangaben und Summenzeilen am Ende selbst
 - Filter für jede Spalte: Werte anhaken, Zahlenbereich, Zeitraum mit Schnellwahl, Suche über alle Spalten
 - Vergleich: Kennzahlen im Detail, Verläufe (Werte, aufsummiert, Abweichung in %), Tabelle je Zeitraum, Kategorien mit Anteilen, größte Veränderungen, Verteilung, Wochentage
+- Eigene Spalten berechnen, z. B. Gewinn = Umsatz − Kosten
+- Trendlinie, Prognose mit Unsicherheitsbereich und Zielwerte mit Ampel
+- Bericht als PDF, jedes Diagramm als PNG-Bild
 - Ergebnisse kopieren und direkt in Excel einfügen
+- Deutsch, Englisch, Spanisch, Französisch und Italienisch
 - Anleitung in der App
 
 ## Installation
